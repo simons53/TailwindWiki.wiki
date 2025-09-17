@@ -132,10 +132,11 @@ Try changing mt-4 to mt-10. What changes do you see?
 
 # Adding a Button
 The possibilities with TailwindCSS don't stop with just text. Why don't we try adding a button? Below your p class, add a button tag now! It should look like this: 
+
+<br>
+<img width="821" height="284" alt="image" src="https://github.com/user-attachments/assets/071814f5-b955-424d-bb18-048a0a06abd0" />
 <br>
 
-<img width="767" height="486" alt="Screenshot 2025-09-16 182211" src="https://github.com/user-attachments/assets/8f257b8c-5d15-4f5c-9fd7-9f64b4b58ffc" />
-<br>
 Now let's add a class. Change the button you just added to this:
 <br>
 <br>
