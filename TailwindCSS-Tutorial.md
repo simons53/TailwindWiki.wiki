@@ -55,7 +55,7 @@ To start using Tailwind without an existing webpage, you'll need an HTML file. P
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Tailwind Demo</title>
 
-    <!-- Tailwind via CDN (easy mode for class) -->
+    // CDN Linked Tailwind Stylesheet
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 
 </head>
@@ -66,7 +66,7 @@ To start using Tailwind without an existing webpage, you'll need an HTML file. P
 </html>
 ```
 
-To view what your webpage looks like with no styling, run your page with Live Server. This can be found at the bottom of the VS Code Window, labeled with the words Go Live. (If it's not visible, check that it has been downloaded properly in the [extensions](https://code.visualstudio.com/api/get-started/your-first-extension) tab on the side of the window.) <br>
+To view what your webpage looks like with no styling, run your page locally or with Live Server. This can be found at the bottom of the VS Code Window, labeled with the words Go Live. (If it's not visible, check that it has been downloaded properly in the [extensions](https://code.visualstudio.com/api/get-started/your-first-extension) tab on the side of the window.) <br>
 <img width="510" height="21" alt="Screenshot 2025-09-16 175254" src="https://github.com/user-attachments/assets/923b6032-d36b-4b30-b6d7-a0eb9b9df3b7" />
 <br>
 You should get a page that looks something like this: 
