@@ -186,6 +186,7 @@ There are many more things that Tailwind can do, so if you ever want to expand y
 Let's add an h2 class to practice! Inside your body tags, add the following code:
 <br>
 <br>
+
 ```html 
 <h2 class="text-2xl md:text-4xl font-semibold">Resize the window!</h2>
 ```
