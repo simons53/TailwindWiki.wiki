@@ -3,7 +3,7 @@
 ![tailwind-css](https://github.com/user-attachments/assets/a8bd6bc8-dc21-409e-af52-ee78cec58a2a)
 
  <br>
-Tailwind CSS is a modern utility-first CSS framework designed for building responsive and customizable web interfaces. It differs from Bootstrap as element classes such as buttons are not predefines. Instead, it used CSS classes that are used to style elements. TailwindCSS is like a big box of ready-made “Lego pieces” for website styling. Each class is one small piece, like padding, color, or text size, and you snap them together to build buttons, layouts, and entire pages without writing a bunch of CSS.
+Tailwind CSS is a modern utility-first CSS framework designed for building responsive and customizable web interfaces. It differs from Bootstrap, as element classes such as buttons are not predefined. Instead, it used CSS classes that are used to style elements. TailwindCSS is like a big box of ready-made “Lego pieces” for website styling. Each class is one small piece, like padding, color, or text size, and you snap them together to build buttons, layouts, and entire pages without writing a bunch of CSS.
 <br>
 <br>
 
