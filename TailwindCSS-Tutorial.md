@@ -38,7 +38,7 @@ In this tutorial, we will be using Visual Studio Code, a source code editor. Add
 * [Download Live Server for VS Code](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 <br>
 
-Once installed, you should be able to start using Tailwind soon!
+If deciding to follow this tutorial, you should have a computer that can run these sites. Simililarly, you should have some knowledge of HTML. But since this is pretty simple, you don't need much training to get started!
 
 
 
