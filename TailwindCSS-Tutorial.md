@@ -196,6 +196,71 @@ Now you have a webpage completed with TailwindCSS styling! In this training modu
 There are many more things that Tailwind can do, so if you ever want to expand your knowledge, try adding it to your existing HTML pages. See how creative you can get! If you'd like to share your finished code, feel free to push it to GitHub!
 <br>
 
+# Lab Assignment
+
+Now try some on your own! Using these starter files, do your best to style a navbar, hero section, card grid, or a simple form on your own.
+
+A) Navbar (flex layout)
+
+```html 
+<nav class="bg-white shadow mb-6">
+  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a class="text-xl font-bold text-blue-600" href="#">Brand</a>
+    <ul class="flex gap-4 text-gray-700">
+      <li><a class="hover:text-blue-600" href="#">Home</a></li>
+      <li><a class="hover:text-blue-600" href="#">Features</a></li>
+      <li><a class="hover:text-blue-600" href="#">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+```
+
+B) Hero section
+
+```html
+<section class="max-w-4xl mx-auto bg-white rounded-lg shadow p-8 text-center">
+  <h2 class="text-3xl font-bold text-gray-900">Build faster with Tailwind</h2>
+  <p class="text-gray-600 mt-2">Utility classes = less CSS, more speed.</p>
+  <div class="mt-4">
+    <a class="inline-block bg-blue-600 text-white px-5 py-2 rounded hover:bg-blue-700"
+       href="#">Get Started</a>
+  </div>
+</section>
+
+```
+
+C) Card grid (responsive)
+
+```html
+<section class="max-w-4xl mx-auto mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  <article class="bg-white rounded-lg shadow p-4">
+    <h3 class="text-lg font-semibold">Card Title</h3>
+    <p class="text-gray-600 mt-1">Short description goes here.</p>
+    <button class="mt-3 bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Action</button>
+  </article>
+  <!-- duplicate article 2–3 times and tweak text -->
+</section>
+```
+
+D) Simple form
+
+```html
+<form class="max-w-md mx-auto mt-10 bg-white rounded-lg shadow p-6 space-y-4">
+  <div>
+    <label class="block text-sm font-medium text-gray-700">Name</label>
+    <input class="mt-1 w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+           type="text" placeholder="Your name">
+  </div>
+  <div>
+    <label class="block text-sm font-medium text-gray-700">Email</label>
+    <input class="mt-1 w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+           type="email" placeholder="[you@example.com](mailto:you@example.com)">
+  </div>
+  <button class="w-full bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Send</button>
+</form>
+```
+
 # TailWindCSS Cheatsheet
 Curious what else you can do with Tailwind? Below is a cheatsheet so that you can practice on your own!
 <br>
