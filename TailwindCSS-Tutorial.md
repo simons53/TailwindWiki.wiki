@@ -190,24 +190,11 @@ Want to know what's really happening when you add this class?
 * font-semibold → makes text slightly bold.
 
 # Finishing Up
-Now you have a webpage completed with TailwindCSS styling! If you'd like to share your finished code, feel free to push it to GitHub!
-<br>
-There are many more things that Tailwind can do, so if you ever want to expand your knowledge, try adding it to your existing HTML pages. See how creative you can get!
-<br>
-Let's add an h2 class to practice! Inside your body tags, add the following code:
-<br>
-<br>
+Now you have a webpage completed with TailwindCSS styling! In this training module, we learned how to set up TailwindCSS, use utility classes to style text, colors, spacing, and layouts, make pages responsive with Tailwind’s screen-size modifiers, build common UI elements like buttons, cards, navbars, and forms, and create a simple landing page with at least one custom component.
 
-```html 
-<h2 class="text-2xl md:text-4xl font-semibold">Resize the window!</h2>
-```
 <br>
-Now view your page live, and try shrinking the window. What happens?
+There are many more things that Tailwind can do, so if you ever want to expand your knowledge, try adding it to your existing HTML pages. See how creative you can get! If you'd like to share your finished code, feel free to push it to GitHub!
 <br>
-Want to know what's really happening when you add this class?
-* text-2xl → default size of your text.
-* md:text-4xl → when the screen is “medium” size or bigger, the text changes to extra large.
-* font-semibold → makes text slightly bold.
 
 # TailWindCSS Cheatsheet
 Curious what else you can do with Tailwind? Below is a cheatsheet so that you can practice on your own!
