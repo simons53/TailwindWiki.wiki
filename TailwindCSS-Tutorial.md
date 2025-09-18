@@ -239,6 +239,7 @@ Example: hover:bg-blue-700 active:bg-blue-800
 # Training Module Video
 
 # Training Module Quiz
+Take a quiz on what you've learned [here](https://docs.google.com/forms/d/e/1FAIpQLSfsaOjVvVi294g2jwDaRCVQcxZ1zdTQE5Jcbi8rZyq8kyYHEA/viewform?usp=dialog)!
 
 
 
