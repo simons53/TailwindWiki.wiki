@@ -173,10 +173,29 @@ Curious what everything does?
 
 Try changing bg-green-500 to bg-red-500. What changes do you see?
 
+# Responsivity
+Now let's make our page responsive! But what does that mean?
+<br>
+Responsive web design is a tool that allows a website to automatically adapt its layout, content, and appearance to fit the screen size and orientation of the device it's being viewed on. It's important to add responsive elements to all of your web pages.
+
 # Finishing Up
 Now you have a webpage completed with TailwindCSS styling! If you'd like to share your finished code, feel free to push it to GitHub!
 <br>
 There are many more things that Tailwind can do, so if you ever want to expand your knowledge, try adding it to your existing HTML pages. See how creative you can get!
+<br>
+Let's add an h2 class to practice! Inside your body tags, add the following code:
+<br>
+<br>
+```html 
+<h2 class="text-2xl md:text-4xl font-semibold">Resize the window!</h2>
+```
+<br>
+Now view your page live, and try shrinking the window. What happens?
+<br>
+Want to know what's really happening when you add this class?
+* text-2xl → default size of your text.
+* md:text-4xl → when the screen is “medium” size or bigger, the text changes to extra large.
+* font-semibold → makes text slightly bold.
 
 # TailWindCSS Cheatsheet
 Curious what else you can do with Tailwind? Below is a cheatsheet so that you can practice on your own!
