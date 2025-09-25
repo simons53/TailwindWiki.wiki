@@ -55,7 +55,7 @@ To start using Tailwind without an existing webpage, you'll need an HTML file. P
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Tailwind Demo</title>
 
-    // CDN Linked Tailwind Stylesheet
+    <!-- CDN Linked Tailwind Stylesheet -->
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 
 </head>
