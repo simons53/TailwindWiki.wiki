@@ -115,7 +115,7 @@ We can edit more than just headers, though. Let's try changing our paragraph tex
 On the line below the header that we just changed, replace it with this:
 
 ```html
-<p class="mt-4 text-gray-700">Edit classes in the HTML and refresh to see changes.</p>
+<p class="mt-4 text-gray-700 text-center">Edit classes in the HTML and refresh to see changes.</p>
 ```
 <br>
 Look what we have now:
@@ -124,7 +124,7 @@ Look what we have now:
 <img width="593" height="216" alt="Screenshot 2025-09-16 181546" src="https://github.com/user-attachments/assets/6fea2c97-281e-4231-8ce4-dc546d3b5fde" />
 <br>
 
-The only difference in this class is our text color and margin!
+The only difference in this class is our text color, margin, and centering!
 * mt-4 → adds margin on top
 * text-gray-700 → makes the text gray
 
